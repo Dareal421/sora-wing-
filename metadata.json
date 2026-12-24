@@ -1,0 +1,6 @@
+{
+  "name": "Sora Wing",
+  "description": "A colorful anime flying obstacle game where winged flyers weave between floating islands, waterfalls, and sky rings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
